@@ -1,5 +1,7 @@
 This repository contains code from the Control Engineering Laboratory at Sophia University for the Honda AI-Formula program.
 
+[MATLAB vehicle model and runnable example](matlab/vehicle_model/README.md)
+
 Contributors
 
 Prof. Wenjing Cao
